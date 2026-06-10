@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Website Modern Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>Website Saya</h1>
+    <p>Belajar HTML & CSS</p>
+</header>
+
+<!-- NAVBAR -->
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Tentang</a>
+    <a href="#">Kontak</a>
+</nav>
+
+<!-- KONTEN -->
+<main>
+    <h2>Selamat Datang</h2>
+    <p>Ini adalah contoh website sederhana dengan tampilan modern.</p>
+
+    <!-- INFO -->
+    <div class="info-box">
+        💡 Tips: Isi nama dan pesan lalu klik kirim!
+    </div>
+
+    <!-- FORM -->
+    <div class="form-container">
+        <h3>Isi Data</h3>
+
+        <div class="input-group">
+            <input type="text" id="nama" required>
+            <label>Nama</label>
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="pesan" required>
+            <label>Pesan</label>
+        </div>
+
+        <button class="btn" onclick="tampilData()">Kirim</button>
+
+        <p id="hasil"></p>
+    </div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Website Saya</p>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+function tampilData() {
+    let nama = document.getElementById("nama").value;
+    let pesan = document.getElementById("pesan").value;
+
+    document.getElementById("hasil").innerHTML =
+        "Halo " + nama + "! Pesan kamu: " + pesan;
+}
+</script>
+
+</body>
+</html>

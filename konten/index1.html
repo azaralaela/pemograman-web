@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cupcake House - Website</title>
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <style>
+        /* CSS SECTION */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            text-decoration: none;
+            list-style: none;
+        }
+
+        body {
+            background-color: #f89ad1; /* Background Pink sesuai video */
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            color: #ff0095;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 2rem 5%;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .icon-cart img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: white;
+            padding: 5px;
+            cursor: pointer;
+        }
+
+        .title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 2.5rem;
+            font-weight: 800;
+        }
+
+        .title-img {
+            width: 40px;
+            border-radius: 50%;
+        }
+
+        .enjoy-text {
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+
+        /* Slider Section */
+        #tranding {
+            padding: 4rem 0;
+        }
+
+        .tranding-slider {
+            height: 52rem;
+            padding: 2rem 0;
+            position: relative;
+        }
+
+        .tranding-slide {
+            width: 32rem;
+            height: 40rem;
+            position: relative;
+        }
+
+        .tranding-slide-img img {
+            width: 100%;
+            height: 100%;
+            border-radius: 2.5rem;
+            object-fit: cover;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        /* Swiper Pagination Style */
+        .swiper-pagination-bullet {
+            background: #ff0095 !important;
+        }
+
+        /* Social Networks */
+        .networks {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .networks i {
+            font-size: 2.5rem;
+            color: #ff0095;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .networks i:hover {
+            color: white;
+            transform: scale(1.2);
+        }
+
+        /* Hilangkan shadow bawaan swiper yang mengganggu */
+        .swiper-slide-shadow-left,
+        .swiper-slide-shadow-right {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <div class="icon-cart">
+                <img src="https://cdn-icons-png.flaticon.com/512/992/992747.png" alt="Cart">
+            </div>
+            <div class="title">
+                <img src="https://cdn-icons-png.flaticon.com/512/992/992747.png" alt="Logo" class="title-img">
+                <span>Cupcake house</span>
+            </div>
+        </div>
+        <p class="enjoy-text">Enjoy tasty cupcake 🧁</p>
+    </header>
+
+    <main>
+        <section id="tranding">
+            <div class="container">
+                <div class="swiper tranding-slider">
+                    <div class="swiper-wrapper">
+                        
+                        <div class="swiper-slide tranding-slide">
+                            <div class="tranding-slide-img">
+                                <img src="https://preppykitchen.com/wp-content/uploads/2022/07/Strawberry-Cupcakes-Feature.jpg" alt="Cupcake 1">
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide tranding-slide">
+                            <div class="tranding-slide-img">
+                                <img src="https://mikebakesnyc.com/wp-content/uploads/2025/01/Photo-Jan-07-2025-5-53-36-PM-scaled.jpghttps://mikebakesnyc.com/wp-content/uploads/2025/01/Photo-Jan-07-2025-5-53-36-PM-scaled.jpg" alt="Cupcake 2">
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide tranding-slide">
+                            <div class="tranding-slide-img">
+                                <img src="https://i.pinimg.com/736x/92/1d/23/921d23581eed7db8584c4a44186c6636.jpg" alt="Cupcake 3">
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide tranding-slide">
+                            <div class="tranding-slide-img">
+                                <img src="https://images.unsplash.com/photo-1587668178277-295251f900ce?q=80&w=500" alt="Cupcake 4">
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide tranding-slide">
+                            <div class="tranding-slide-img">
+                                <img src="https://images.unsplash.com/photo-1599785209707-a456fc1337bb?q=80&w=500" alt="Cupcake 5">
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </section>
+
+        <div class="networks">
+            <i class='bx bxl-instagram-alt'></i>
+            <i class='bx bxl-tiktok'></i>
+            <i class='bx bxl-facebook-square'></i>
+            <i class='bx bxl-youtube'></i>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        var trandingSlider = new Swiper('.tranding-slider', {
+            effect: 'coverflow',
+            grabCursor: true,
+            centeredSlides: true,
+            loop: true,
+            slidesPerView: 'auto',
+            coverflowEffect: {
+                rotate: 0,
+                stretch: 0,
+                depth: 100,
+                modifier: 2.5,
+            },
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            }
+        });
+    </script>
+</body>
+</html>
